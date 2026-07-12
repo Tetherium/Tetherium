@@ -8,6 +8,8 @@ I'm a developer who bridges the gap between **theoretical computer science** and
 
 ---  
 
+[![GitHub Tamagotchi](https://git-dragon.vercel.app/api/dragon?username=Tetherium)](https://git-dragon.vercel.app)
+
 ###  Tech Stack
 
 #### **Languages & Core**
