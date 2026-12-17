@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="99" viewBox="0 0 1280 99">
+<style>@font-face{font-family:sans;src:url(data:font/woff2;base64,d09GMgABAAAAAAXIABAAAAAAC1wAAAVrAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGjwbgiQcVgZgP1NUQVQqAGQRCAqIdIc2CyIAATYCJANABCAFhCQHIAwHG2YJo6KU0cmQ/VWCTYZz/WAFgYDJiFOmw1pdDBotwwIHxjVu1aWOKzX8z2OF9bI/vg7+vx/7/drn3ueIWyQRzRKlM10sdNFEhcQQNRIa3uSbRM4P/anvJ+mQn9IhCwWFGflnEm90YZ3Gw33jIf/27ooTrDUPLAuwLZCSKGuephBgYAGm39YmnFj4aMgak97CgqlChVC2hd3iYANOIECJId/0bGCJGTpmumiKAtnhxKfD6SZScYtuWn8HhWCURaVGifzjkz7QE9C/zFkVUjVCTV+7/VeHQBMgDyRJHpFCEinO4UQmQVLSJCuPFCpkBLLahMGNaTkl4LI1YiZwEQHuCGhV2kywDQhIZNLMHVlmFQI44QxbpQEA/hMw/D+Wf8fuf+skX94QMGLykJJzklLmSQitnEmJ/SIRCaTmAnAYqbKLpk0dn37543nyynJtFHge/k2rbkRGqFBXknqiwmMidZk8MeutlRPsygoApsTZaIGwoAHc8mSjEwDHkGHV4ucD4onQmwC5AeizVkATPG14NJRBQB3codZgCDxYGlBNrAMMBJIOT64nmAcUcZOPalJMScfAAiveQjeTzWw/669+6se+73u+49sgwCWa4inEghC0o4ASoB1AL5AXotHq46zFUwexVWxo9XUJSBFKCqy7uPZKQ8o1GmN+HmGQzaG5gHj7cNSYbzl9YUFLzs0BWXfVd8PEGIXVl0ORfQ6isDo7O0KOhynzeaUZZ0FccW4MzZnQ9Sl7DX31R4Ao6z9blgs9qnleqdJxiSSQ93hOXGUicF2Ts1V4MM0haBKtkMlWZ2dQlVpTCM+RFYkx3B6gdspEtCTvjqAg+9yTYI0xX3bcbxtC8zvi36JG//w04uODkvkOa7/UF/BrZO+bm4LVWeeYRooyGARQnKGgHe2Id6DZBraWCE2kQmySSBoCzdd3FqFwb2yqPifoSFB8riI5JSmSG4z/MdSS7qoSR+UnJMiqTOLsbCwsqSUn5EgIe/MGW3aOFfC0/FZLlqtJIi9MgF0adkSBUAYmTbYWuhRGouxUGelKiaLsxm5/eQePyeykJoiIIrGikxn77ODuoN7eSqUEnElVcXJuo1uh9ChlnEzQW3/Zw+lA6z6ZB5omCDbG5WZlEDNysqSZSHxdYMmyKBS2PFKe3GZWZGXqE6S2HJ7WIz0+IjJ4RBW5lFPObVX8iuuRhL+HtA60gkSWQ5psLXAriETSgKxKRaY5LjsrjZjWoZVKoujrkLov+2QepHR+skx5qIaERx7I8U6aswtD3GH+pLTvi/F4yaPKLArxdGQAeGrcW0zKtQc3bYXgHvj67vr8IbaUKpdk6fMqio2ZKEZzuNLpFT5+O7w/7K4i50TkWUqA8Gi43z7NvjsH7pzSnMKFBDVoYFefnvqXTv9Lpa3Q6StQ/hiSgkKEBzLCW8N4aTqNTvOtOa1OUzf5U3AtLiApv8GAf/iwRRtGwLAwOya2q+xfOoQ3gPt96p1e+nzz/1vPhouqH0kyAMLPyRh+hPBZNAMEiNp7X1DvH7YANbNAmAdCROIGQfIPERnNFtGVFufK9Uj0xCA1gC7MFFzE70NAkRJO5hGWvlpgIGMJnuoMcMt3EUiHQWDSLkEw4giIhhSBhBox7KQ+JA5BHmBc4mUWKWmpaWCKWTRqppTOxgyjZKeXg+4lkMTMoEUZJRuysZaZCVkYITFrt8BgZL0/WceR209afFJpskmPIE97Y8Plk5lZ7GaTPGHEYZqshGZq95eBBXWkDjZPdCVypB4N80N4yNgLHoSxsIsjIqKmRZMOTYRiAzMjEdV/aANajUz0Gqe2xSiZiNg35xVQRzjwQJjvE6b8Qv+3zgjnAQAAAA==) format('woff2');unicode-range:U+0000-00FF,U+2000-20FF}
+.mono{font-family:mono,monospace}.sans{font-family:sans,Arial,sans-serif}
+.pop,.drop,.flip,.shine,.run,.draw{transform-origin:center;transform-box:fill-box;animation:pop 12s cubic-bezier(.22,.68,.28,1) infinite both}
+@keyframes pop{0%,94%,100%{opacity:0;transform:scale(.35)}4%,87%{opacity:1;transform:scale(1)}}
+.drop{animation-name:drop}
+@keyframes drop{0%,95%,100%{opacity:0;transform:translateY(-20px)}5%,87%{opacity:1;transform:translateY(0)}}
+.flip{animation-name:flip}
+@keyframes flip{0%,94%,100%{opacity:0;transform:scaleX(0)}5%,87%{opacity:1;transform:scaleX(1)}}
+.shine{animation-name:shine}
+@keyframes shine{0%,93%,100%{opacity:.08;transform:scale(.6)}4%,88%{opacity:1;transform:scale(1)}18%,27%{filter:brightness(1)}21%{filter:brightness(1.55)}}
+.run{animation-name:run}
+@keyframes run{0%,93%,100%{opacity:0}3%,88%{opacity:1}}
+.draw{animation-name:draw;transform-origin:top}
+@keyframes draw{0%,94%,100%{transform:scaleY(0)}10%,87%{transform:scaleY(1)}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<rect x="1" y="1" width="1278" height="97" fill="#080f1b" rx="24" stroke="#233244" stroke-width="2"/>
+<rect x="39" y="35" width="13" height="13" fill="#45d9ff" rx="3" /><rect x="55" y="35" width="13" height="13" fill="#ff5469" rx="3" /><rect x="39" y="51" width="13" height="13" fill="#45d9ff" rx="3" /><text x="85" y="62" text-anchor="start" class="sans" font-size="36" fill="#f0f6ff" >Selected projects</text></svg>

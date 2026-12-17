@@ -1,0 +1,134 @@
+{
+  "username": "Tetherium",
+  "avatar": "https://avatars.githubusercontent.com/u/111617708?v=4",
+  "name": "Onur Çinkaya",
+  "display": "ONUR",
+  "role": "Computer Scientist & Full-Stack Developer",
+  "location": "İzmir, Türkiye",
+  "about": [
+    "I build automation tools and scale backend services.",
+    "I run microservices with Docker and Kubernetes.",
+    "I use fuzzy logic to analyze data.",
+    "I modified the Pintos kernel."
+  ],
+  "stack": [
+    [
+      "C",
+      "C"
+    ],
+    [
+      "C++",
+      "Cplusplus"
+    ],
+    [
+      "Python",
+      "Python"
+    ],
+    [
+      "JavaScript",
+      "Javascript"
+    ],
+    [
+      "TypeScript",
+      "Typescript"
+    ],
+    [
+      "React",
+      "React"
+    ],
+    [
+      "Next.js",
+      "Nextdotjs"
+    ],
+    [
+      "Node.js",
+      "Nodedotjs"
+    ],
+    [
+      "FastAPI",
+      "Fastapi"
+    ],
+    [
+      "PostgreSQL",
+      "Postgresql"
+    ],
+    [
+      "Redis",
+      "Redis"
+    ],
+    [
+      "Docker",
+      "Docker"
+    ],
+    [
+      "Kubernetes",
+      "Kubernetes"
+    ],
+    [
+      "Linux",
+      "Linux"
+    ],
+    [
+      "Git",
+      "Git"
+    ],
+    [
+      "Actions",
+      "Githubactions"
+    ]
+  ],
+  "projects": [
+    [
+      "GitDragon",
+      "A pixel dragon that grows with each commit and gets hungry when you stop.",
+      "JavaScript",
+      [
+        "SVG",
+        "GitHub API"
+      ],
+      "dragon"
+    ],
+    [
+      "Chatfolio",
+      "A portfolio assistant that answers visitors’ questions about your work.",
+      "JavaScript",
+      [
+        "React",
+        "FastAPI",
+        "Gemini"
+      ],
+      "chat"
+    ],
+    [
+      "Charon-OS",
+      "A desktop assistant that uses voice and vision to automate tasks.",
+      "Python",
+      [
+        "PyQt6",
+        "Gemini Live"
+      ],
+      "os"
+    ],
+    [
+      "ChronoType",
+      "A native Windows app that analyzes typing patterns on your device.",
+      "C",
+      [
+        "C++",
+        "Windows"
+      ],
+      "keyboard"
+    ]
+  ],
+  "links": [
+    [
+      "LinkedIn",
+      "https://www.linkedin.com/in/onur-cinkaya/"
+    ],
+    [
+      "Portfolio",
+      "https://onurcinkaya.cv/gh"
+    ]
+  ],
+  "dragon": "https://git-dragon.vercel.app"
+}
