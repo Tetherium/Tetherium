@@ -1,4 +1,5 @@
 import fs from 'node:fs'
+import {languageSquares} from './language-grid.mjs'
 import {range,rect,line,label,title,motion,palettes,config} from './art.mjs'
 const sample = !fs.existsSync('profile/data/github.json')
 const data = sample ? {
@@ -25,10 +26,7 @@ const total=sorted.reduce((n,[,size])=>n+size,0)
 const entries=sorted.filter(([,v],i)=>i<4 && v/total>=.005)
 const other=total-entries.reduce((n,[,v])=>n+v,0)
 if(other)entries.push(['Other',other])
-// Largest remainder rounding gives exactly 100 squares.
-const counts=entries.map(([,v])=>Math.floor(v*100/total))
-const order=entries.map(([,v],i)=>[i,v*100/total-counts[i]]).sort((a,b)=>b[1]-a[1])
-for(let k=0;k<100-counts.reduce((a,b)=>a+b,0);) {counts[order[k][0]]++;k++}
+const counts=languageSquares(entries.map(([,bytes])=>bytes))
 export function langs(p){
   const colors=[p.blue,p.red,p===palettes.dark?'#ae99ff':'#7954c7',p===palettes.dark?'#ffcb69':'#bc7112',p.muted]
   const cells=counts.flatMap((n,i)=>Array(n).fill(colors[i]))

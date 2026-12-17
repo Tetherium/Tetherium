@@ -1,6 +1,13 @@
 import {XMLValidator} from 'fast-xml-parser'
 import fs from 'node:fs'
 import assert from 'node:assert/strict'
+import {languageSquares} from './language-grid.mjs'
+
+assert.deepEqual(languageSquares([337,337,326]),[34,34,32])
+assert.deepEqual(languageSquares([1,1,1]),[34,33,33])
+assert.deepEqual(languageSquares([40,30,20,10]),[40,30,20,10])
+assert.deepEqual(languageSquares([]),[])
+
 const md=fs.readFileSync('README.md','utf8')
 const files=Array.from(md.matchAll(/(?:src|srcset)="(profile\/cards\/[^"]+)"/g),m=>m[1])
 assert.equal(new Set(files).size,28)
